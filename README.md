@@ -4,7 +4,15 @@
 
 📍 Casablanca, Maroc · [LinkedIn](https://www.linkedin.com/in/amina-elharchaoui-1a1425199) · [amina.elharchaoui11@gmail.com](mailto:amina.elharchaoui11@gmail.com)
 
-Je teste un système de facturation chez Orange Maroc. J'y ai conçu une suite de plus de 120 tests automatisés, qui a réduit de 60 % le temps de régression. Je viens du développement backend (Java, Spring Boot).
+Ingénieure QA avec un parcours de développeuse, je teste une application à tous les niveaux : l'API, la base de données et l'interface.
+
+- **Automatisation :** suites de tests conçues de zéro avec Robot Framework, Selenium, Playwright et Python
+- **API et données :** tests d'API REST avec Postman et SoapUI, contrôles de cohérence en SQL
+- **CI/CD :** tests lancés automatiquement avec Jenkins et GitHub Actions
+- **Méthode :** scénarios en Gherkin (BDD), tests fonctionnels, E2E et de régression, en équipe Agile/Scrum
+- **Développement :** Java, Spring Boot, Angular et TypeScript, pour comprendre l'origine d'un bug et pas seulement le signaler
+
+**Aujourd'hui, chez Orange Maroc**, je teste un système de facturation critique : plus de 120 tests automatisés et 60 % de temps de régression en moins.
 
 ## Projets
 
